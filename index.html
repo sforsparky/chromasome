@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <!-- viewport-fit=cover: draw under the notch and home indicator; the CSS pads by the safe-area insets. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
@@ -34,7 +35,11 @@
     <meta name="twitter:image" content="https://chromasome.inmydna.com/og-image.png" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Crawler text; React replaces it on mount. -->
+      <h1>Chromasome: Color Palette Generator</h1>
+      <p>Generate, lock and share color palettes. Export to CSS, Tailwind, JSON or PNG, or pull a palette from any image. Free, in your browser.</p>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
