@@ -109,7 +109,7 @@ export function ExportDialog({ open, onClose, proportional }: Props) {
             {png ? <img className="export__preview" src={png.url} alt="Palette preview" /> : <div className="export__loading">Rendering…</div>}
           </>
         ) : (
-          <pre className="export__code">
+          <pre className="export__code" data-nosnippet>
             <code>{text}</code>
           </pre>
         )}
